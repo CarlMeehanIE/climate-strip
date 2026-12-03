@@ -4,6 +4,7 @@
   "version": "0.2.2",
   "tree": "mystrip_climate@0.2.2",
   "modules": [
+    "src/ui_locale.js",
     "src/strip.js",
     "src/bar_link.js",
     "src/types.js",
