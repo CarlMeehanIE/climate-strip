@@ -45,6 +45,7 @@
  * (robertnisipeanu/mgu-store, GPL-3.0). Node 8 compatible.
  */
 'use strict';
+const { t } = require('./ui_locale.js');
 const OnlineApp = require('oap-sdk/src/core/OnlineApp.js');
 const logging = require('oap-sdk/src/logging/logging');
 const someipBuilders = require('oap-sdk/src/someip/someipBuilders');
@@ -741,8 +742,8 @@ class ClimateStrip extends OnlineApp {
         }
         const status = this._busy ? 'Sending…' : (this._note || this._barNote() ||
             'Tap a seat to step its heating up (off after the highest), the wheel to turn it on or off.');
-        this._setCell(C.status, 'Text', status);
-        this._list(C.rows, this._rows().map((r) => r.text));
+        this._setCell(C.status, 'Text', t(status));
+        this._list(C.rows, this._rows().map((r) => t(r.text)));
         this._list(C.log, this._log);
     }
 
